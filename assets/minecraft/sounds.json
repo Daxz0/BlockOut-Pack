@@ -1,26 +1,14 @@
 {
-    "entity.fishing_bobber_custom": {
-      "sounds": [
-        {
-          "name": "custom/fishing_sound"
-        }
-      ],
-      "subtitle": "Throwing Rod..."
-    },
-    "music.background_1": {
-      "sounds": [
-        {
-          "name": "custom/background_music"
-        }
-      ],
-      "subtitle": "Background Music (I) - Created by Soup Can"
-    },
-    "music.background_2": {
-      "sounds": [
-        {
-          "name": "custom/background_music_2"
-        }
-      ],
-      "subtitle": "Background Music (II) - Created by Soup Can"
-    }
+  "entity.player.attack.weak":      { "replace": true, "sounds": [] },
+  "entity.player.attack.strong":    { "replace": true, "sounds": [] },
+  "entity.player.attack.nodamage":  { "replace": true, "sounds": [] },
+  "entity.player.attack.knockback": { "replace": true, "sounds": [] },
+  "entity.player.attack.crit":      { "replace": true, "sounds": [] },
+  "entity.player.attack.sweep":     { "replace": true, "sounds": [] },
+
+  "blockout.chase": {
+    "sounds": [
+      { "name": "chase", "stream": true, "subtitle": "Killer Chase Theme - Created by Soup Can" }
+    ]
   }
+}

@@ -1,0 +1,10 @@
+{
+  "providers": [
+    {"type": "bitmap", "file": "blockout/bars/repair_gen.png", "ascent": 10, "height": 60, "chars": ["\uA001"]},
+    {"type": "bitmap", "file": "blockout/bars/wiggle_bar.png", "ascent": 10, "height": 60, "chars": ["\uA002"]},
+    {"type": "bitmap", "file": "blockout/bars/recover_bar.png", "ascent": 10, "height": 60, "chars": ["\uA003"]},
+    {"type": "bitmap", "file": "blockout/bars/healing_bar.png", "ascent": 10, "height": 60, "chars": ["\uA004"]},
+    {"type": "bitmap", "file": "blockout/bars/heal_bar.png", "ascent": 10, "height": 60, "chars": ["\uA005"]},
+    {"type": "bitmap", "file": "blockout/bars/bar_filler.png", "ascent": -20, "height": 4, "chars": ["\uA010"]}
+  ]
+}

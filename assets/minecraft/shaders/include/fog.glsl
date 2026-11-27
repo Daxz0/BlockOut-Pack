@@ -27,7 +27,6 @@ float linear_fog_value(float vertexDistance, float fogStart, float fogEnd) {
 }
 
 float total_fog_value(float sphericalVertexDistance, float cylindricalVertexDistance, float environmentalStart, float environmantalEnd, float renderDistanceStart, float renderDistanceEnd) {
-    // Pull the render distance fog in close, and start it early so it ramps up gradually
     renderDistanceEnd *= FOG_DISTANCE_SCALE;
     renderDistanceStart = renderDistanceEnd * FOG_START_RATIO;
 
